@@ -17,6 +17,8 @@
 
 The balanced score weights electric volume at 40%, electric share at 35%, and electric volume growth at 25%. Karnataka leads the balanced and adoption-first scenarios. Maharashtra leads the volume-first scenario. A pilot decision would also require city-level evidence on dealer coverage, competition, service capacity, and unit economics. [Methodology and data definitions](docs/methodology.md)
 
+The results use a dated VAHAN snapshot. A follow-up retrieval of the same eight queries found changes of up to 10 registrations across the 24 counts. Every state kept the same rank in all three scenarios. [Verification, direct source links, and worked example](docs/verification.md)
+
 ## Explore the project
 
 | Artifact | What it contains |
@@ -26,6 +28,7 @@ The balanced score weights electric volume at 40%, electric share at 35%, and el
 | [Registration data](data/registrations.csv) | Twelve state-year observations with counts, shares, and growth |
 | [Scenario results](data/market_shortlist.csv) | 2025 metrics, scores, and ranks for all three weightings |
 | [Source snapshot](data/vahan_source.json) | Eight public VAHAN queries and their response rows, retrieved with Firecrawl |
+| [Verification script](verify_data.py) | Checks saved counts, derived metrics, and scenario ranks against the dated captures |
 
 On the **Adoption trends** page, the State slicer filters both charts and the registration table. The **Market shortlist** page compares ranks across all three weighting scenarios. Open the `.pbip` in Power BI Desktop with its adjacent report and semantic model folders. If a fresh copy shows an incomplete-data banner, select **Refresh now** to load the embedded snapshot. Both pages and the slicer were verified in Power BI Desktop.
 

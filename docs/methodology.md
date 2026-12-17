@@ -6,6 +6,8 @@ The sample covers Gujarat, Karnataka, Maharashtra, and Tamil Nadu from calendar 
 
 The battery-electric count combines VAHAN’s `ELECTRIC(BOV)` and `PURE EV` fuel labels and excludes hybrids. The all-fuel denominator uses every reported two-wheeler fuel type. A row represents an aggregated state and calendar year. The analysis checks for duplicate or missing state-year-series combinations and verifies that every denominator is positive and at least as large as its numerator.
 
+The published outputs use the original December 16 snapshot. The exact retrieval filters and comparison with the December 17 follow-up are documented in the [verification notes](verification.md).
+
 ## Metrics
 
 | Metric | Calculation |
