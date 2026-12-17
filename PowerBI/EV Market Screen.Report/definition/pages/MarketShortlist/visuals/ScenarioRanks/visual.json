@@ -1,0 +1,232 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "ScenarioRanks",
+  "position": {
+    "x": 32,
+    "y": 455,
+    "width": 1216,
+    "height": 263,
+    "z": 3000,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market Screening"
+                    }
+                  },
+                  "Property": "State"
+                }
+              },
+              "queryRef": "Market Screening.State",
+              "nativeQueryRef": "State"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market Screening"
+                    }
+                  },
+                  "Property": "2025 Electric Registrations"
+                }
+              },
+              "queryRef": "Market Screening.2025 Electric Registrations",
+              "nativeQueryRef": "2025 Electric Registrations"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market Screening"
+                    }
+                  },
+                  "Property": "2025 Electric Share"
+                }
+              },
+              "queryRef": "Market Screening.2025 Electric Share",
+              "nativeQueryRef": "2025 Electric Share"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market Screening"
+                    }
+                  },
+                  "Property": "Electric Volume YoY"
+                }
+              },
+              "queryRef": "Market Screening.Electric Volume YoY",
+              "nativeQueryRef": "Electric Volume YoY"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market Screening"
+                    }
+                  },
+                  "Property": "Balanced Rank"
+                }
+              },
+              "queryRef": "Market Screening.Balanced Rank",
+              "nativeQueryRef": "Balanced Rank"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market Screening"
+                    }
+                  },
+                  "Property": "Volume-first Rank"
+                }
+              },
+              "queryRef": "Market Screening.Volume-first Rank",
+              "nativeQueryRef": "Volume-first Rank"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Market Screening"
+                    }
+                  },
+                  "Property": "Adoption-first Rank"
+                }
+              },
+              "queryRef": "Market Screening.Adoption-first Rank",
+              "nativeQueryRef": "Adoption-first Rank"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Market Screening"
+                  }
+                },
+                "Property": "Balanced Rank"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Metrics and sensitivity to scoring weights'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#10213D'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

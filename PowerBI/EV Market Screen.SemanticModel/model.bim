@@ -1,0 +1,201 @@
+{
+  "name": "EV Market Screen",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "sourceQueryCulture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ],
+    "tables": [
+      {
+        "name": "Registrations",
+        "columns": [
+          {
+            "name": "State",
+            "dataType": "string",
+            "sourceColumn": "State",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "Calendar Year",
+            "dataType": "string",
+            "sourceColumn": "Calendar Year",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "Electric Count",
+            "dataType": "int64",
+            "sourceColumn": "Electric Count",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "All Count",
+            "dataType": "int64",
+            "sourceColumn": "All Count",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Registrations",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Snapshot = #table({\"State\", \"Calendar Year\", \"Electric Count\", \"All Count\"}, {",
+                "        {\"Gujarat\", \"2023\", 78324, 1209461},\n        {\"Gujarat\", \"2024\", 64945, 1273421},\n        {\"Gujarat\", \"2025\", 58936, 1432025},\n        {\"Karnataka\", \"2023\", 134740, 1226798},\n        {\"Karnataka\", \"2024\", 155495, 1351284},\n        {\"Karnataka\", \"2025\", 170814, 1348705},\n        {\"Maharashtra\", \"2023\", 167938, 1777801},\n        {\"Maharashtra\", \"2024\", 210142, 2051907},\n        {\"Maharashtra\", \"2025\", 216176, 2294596},\n        {\"Tamil Nadu\", \"2023\", 77834, 1402724},\n        {\"Tamil Nadu\", \"2024\", 114712, 1516519},\n        {\"Tamil Nadu\", \"2025\", 136461, 1640154}",
+                "    }),",
+                "    Typed = Table.TransformColumnTypes(Snapshot, {{\"State\", type text}, {\"Calendar Year\", type text}, {\"Electric Count\", Int64.Type}, {\"All Count\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Electric Registrations",
+            "expression": "SUM('Registrations'[Electric Count])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "All Two-wheeler Registrations",
+            "expression": "SUM('Registrations'[All Count])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Electric Share",
+            "expression": "DIVIDE([Electric Registrations], [All Two-wheeler Registrations])",
+            "formatString": "0.0%"
+          }
+        ]
+      },
+      {
+        "name": "Market Screening",
+        "columns": [
+          {
+            "name": "State",
+            "dataType": "string",
+            "sourceColumn": "State",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "Electric Count",
+            "dataType": "int64",
+            "sourceColumn": "Electric Count",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Share",
+            "dataType": "double",
+            "sourceColumn": "Share",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Growth",
+            "dataType": "double",
+            "sourceColumn": "Growth",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Score",
+            "dataType": "double",
+            "sourceColumn": "Score",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Balanced",
+            "dataType": "int64",
+            "sourceColumn": "Balanced",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Volume First",
+            "dataType": "int64",
+            "sourceColumn": "Volume First",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Adoption First",
+            "dataType": "int64",
+            "sourceColumn": "Adoption First",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Market Screening",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Snapshot = #table({\"State\", \"Electric Count\", \"Share\", \"Growth\", \"Score\", \"Balanced\", \"Volume First\", \"Adoption First\"}, {",
+                "        {\"Karnataka\", 170814, 0.12665037943805355, 0.09851763722306184, 80.38953351526831, 1, 2, 1},\n        {\"Maharashtra\", 216176, 0.0942109199179289, 0.02871391725595074, 72.46333364958093, 2, 1, 2},\n        {\"Tamil Nadu\", 136461, 0.08320011413562385, 0.18959655485040794, 61.93367843772821, 3, 3, 3},\n        {\"Gujarat\", 58936, 0.04115570608055027, -0.09252444376010471, 0.0, 4, 4, 4}",
+                "    }),",
+                "    Typed = Table.TransformColumnTypes(Snapshot, {{\"State\", type text}, {\"Electric Count\", Int64.Type}, {\"Share\", type number}, {\"Growth\", type number}, {\"Score\", type number}, {\"Balanced\", Int64.Type}, {\"Volume First\", Int64.Type}, {\"Adoption First\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "2025 Electric Registrations",
+            "expression": "SUM('Market Screening'[Electric Count])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "2025 Electric Share",
+            "expression": "SELECTEDVALUE('Market Screening'[Share])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Electric Volume YoY",
+            "expression": "SELECTEDVALUE('Market Screening'[Growth])",
+            "formatString": "0.0%;-0.0%;0.0%"
+          },
+          {
+            "name": "Balanced Score",
+            "expression": "SELECTEDVALUE('Market Screening'[Score])",
+            "formatString": "0.0"
+          },
+          {
+            "name": "Balanced Rank",
+            "expression": "SELECTEDVALUE('Market Screening'[Balanced])",
+            "formatString": "0"
+          },
+          {
+            "name": "Volume-first Rank",
+            "expression": "SELECTEDVALUE('Market Screening'[Volume First])",
+            "formatString": "0"
+          },
+          {
+            "name": "Adoption-first Rank",
+            "expression": "SELECTEDVALUE('Market Screening'[Adoption First])",
+            "formatString": "0"
+          }
+        ]
+      }
+    ]
+  }
+}

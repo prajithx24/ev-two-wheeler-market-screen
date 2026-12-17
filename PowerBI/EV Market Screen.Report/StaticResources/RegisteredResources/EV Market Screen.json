@@ -1,0 +1,26 @@
+{
+  "name": "EV Market Screen",
+  "background": "#FFFFFF",
+  "foreground": "#10213D",
+  "tableAccent": "#067962",
+  "dataColors": [
+    "#794AB5",
+    "#067962",
+    "#215EBA",
+    "#9B4C12"
+  ],
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI",
+      "color": "#10213D"
+    },
+    "title": {
+      "fontFace": "Segoe UI",
+      "color": "#10213D"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#43546C"
+    }
+  }
+}

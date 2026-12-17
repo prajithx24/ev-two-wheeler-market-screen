@@ -1,0 +1,210 @@
+{
+  "publisher": "Ministry of Road Transport & Highways, Government of India",
+  "source": "VAHAN Public Dashboard",
+  "dashboard": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahan",
+  "retrieved_on": "2026-12-16",
+  "period": "Calendar years 2023–2025",
+  "scope": "All RTOs in each selected state; category group Two Wheeler; active compliant and non-compliant records; no archive flags. Electric series includes ELECTRIC(BOV) and PURE EV fuel labels, excludes hybrids.",
+  "queries": [
+    {
+      "state_code": "MH",
+      "series": "all_registrations",
+      "url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/durationWiseRegistrationTable?stateCode=MH&rtoCode=0&fromYear=2023&toYear=2025&timePeriod=0&calendarType=1&archiveTypeAC=ACTIVE_COMPLIANT&archiveTypeANC=ACTIVE_NON_COMPLIANT&vehicleCategoryGroup%5B%5D=Two%20Wheeler",
+      "response": [
+        {
+          "year": 2025,
+          "yearAsString": null,
+          "registeredVehicleCount": 2294596,
+          "monthlyCountList": null
+        },
+        {
+          "year": 2024,
+          "yearAsString": null,
+          "registeredVehicleCount": 2051907,
+          "monthlyCountList": null
+        },
+        {
+          "year": 2023,
+          "yearAsString": null,
+          "registeredVehicleCount": 1777801,
+          "monthlyCountList": null
+        }
+      ]
+    },
+    {
+      "state_code": "MH",
+      "series": "electric_registrations",
+      "url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/durationWiseRegistrationTable?stateCode=MH&rtoCode=0&fromYear=2023&toYear=2025&timePeriod=0&calendarType=1&archiveTypeAC=ACTIVE_COMPLIANT&archiveTypeANC=ACTIVE_NON_COMPLIANT&vehicleCategoryGroup%5B%5D=Two%20Wheeler&vehicleFuels%5B%5D=ELECTRIC(BOV)&vehicleFuels%5B%5D=PURE%20EV",
+      "response": [
+        {
+          "year": 2025,
+          "yearAsString": null,
+          "registeredVehicleCount": 216176,
+          "monthlyCountList": null
+        },
+        {
+          "year": 2024,
+          "yearAsString": null,
+          "registeredVehicleCount": 210142,
+          "monthlyCountList": null
+        },
+        {
+          "year": 2023,
+          "yearAsString": null,
+          "registeredVehicleCount": 167938,
+          "monthlyCountList": null
+        }
+      ]
+    },
+    {
+      "state_code": "KA",
+      "series": "all_registrations",
+      "url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/durationWiseRegistrationTable?stateCode=KA&rtoCode=0&fromYear=2023&toYear=2025&timePeriod=0&calendarType=1&archiveTypeAC=ACTIVE_COMPLIANT&archiveTypeANC=ACTIVE_NON_COMPLIANT&vehicleCategoryGroup%5B%5D=Two%20Wheeler",
+      "response": [
+        {
+          "year": 2025,
+          "yearAsString": null,
+          "registeredVehicleCount": 1348705,
+          "monthlyCountList": null
+        },
+        {
+          "year": 2024,
+          "yearAsString": null,
+          "registeredVehicleCount": 1351284,
+          "monthlyCountList": null
+        },
+        {
+          "year": 2023,
+          "yearAsString": null,
+          "registeredVehicleCount": 1226798,
+          "monthlyCountList": null
+        }
+      ]
+    },
+    {
+      "state_code": "KA",
+      "series": "electric_registrations",
+      "url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/durationWiseRegistrationTable?stateCode=KA&rtoCode=0&fromYear=2023&toYear=2025&timePeriod=0&calendarType=1&archiveTypeAC=ACTIVE_COMPLIANT&archiveTypeANC=ACTIVE_NON_COMPLIANT&vehicleCategoryGroup%5B%5D=Two%20Wheeler&vehicleFuels%5B%5D=ELECTRIC(BOV)&vehicleFuels%5B%5D=PURE%20EV",
+      "response": [
+        {
+          "year": 2025,
+          "yearAsString": null,
+          "registeredVehicleCount": 170814,
+          "monthlyCountList": null
+        },
+        {
+          "year": 2024,
+          "yearAsString": null,
+          "registeredVehicleCount": 155495,
+          "monthlyCountList": null
+        },
+        {
+          "year": 2023,
+          "yearAsString": null,
+          "registeredVehicleCount": 134740,
+          "monthlyCountList": null
+        }
+      ]
+    },
+    {
+      "state_code": "TN",
+      "series": "all_registrations",
+      "url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/durationWiseRegistrationTable?stateCode=TN&rtoCode=0&fromYear=2023&toYear=2025&timePeriod=0&calendarType=1&archiveTypeAC=ACTIVE_COMPLIANT&archiveTypeANC=ACTIVE_NON_COMPLIANT&vehicleCategoryGroup%5B%5D=Two%20Wheeler",
+      "response": [
+        {
+          "year": 2025,
+          "yearAsString": null,
+          "registeredVehicleCount": 1640154,
+          "monthlyCountList": null
+        },
+        {
+          "year": 2024,
+          "yearAsString": null,
+          "registeredVehicleCount": 1516519,
+          "monthlyCountList": null
+        },
+        {
+          "year": 2023,
+          "yearAsString": null,
+          "registeredVehicleCount": 1402724,
+          "monthlyCountList": null
+        }
+      ]
+    },
+    {
+      "state_code": "TN",
+      "series": "electric_registrations",
+      "url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/durationWiseRegistrationTable?stateCode=TN&rtoCode=0&fromYear=2023&toYear=2025&timePeriod=0&calendarType=1&archiveTypeAC=ACTIVE_COMPLIANT&archiveTypeANC=ACTIVE_NON_COMPLIANT&vehicleCategoryGroup%5B%5D=Two%20Wheeler&vehicleFuels%5B%5D=ELECTRIC(BOV)&vehicleFuels%5B%5D=PURE%20EV",
+      "response": [
+        {
+          "year": 2025,
+          "yearAsString": null,
+          "registeredVehicleCount": 136461,
+          "monthlyCountList": null
+        },
+        {
+          "year": 2024,
+          "yearAsString": null,
+          "registeredVehicleCount": 114712,
+          "monthlyCountList": null
+        },
+        {
+          "year": 2023,
+          "yearAsString": null,
+          "registeredVehicleCount": 77834,
+          "monthlyCountList": null
+        }
+      ]
+    },
+    {
+      "state_code": "GJ",
+      "series": "all_registrations",
+      "url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/durationWiseRegistrationTable?stateCode=GJ&rtoCode=0&fromYear=2023&toYear=2025&timePeriod=0&calendarType=1&archiveTypeAC=ACTIVE_COMPLIANT&archiveTypeANC=ACTIVE_NON_COMPLIANT&vehicleCategoryGroup%5B%5D=Two%20Wheeler",
+      "response": [
+        {
+          "year": 2025,
+          "yearAsString": null,
+          "registeredVehicleCount": 1432025,
+          "monthlyCountList": null
+        },
+        {
+          "year": 2024,
+          "yearAsString": null,
+          "registeredVehicleCount": 1273421,
+          "monthlyCountList": null
+        },
+        {
+          "year": 2023,
+          "yearAsString": null,
+          "registeredVehicleCount": 1209461,
+          "monthlyCountList": null
+        }
+      ]
+    },
+    {
+      "state_code": "GJ",
+      "series": "electric_registrations",
+      "url": "https://analytics.parivahan.gov.in/analytics/publicdashboard/vahandashboard/durationWiseRegistrationTable?stateCode=GJ&rtoCode=0&fromYear=2023&toYear=2025&timePeriod=0&calendarType=1&archiveTypeAC=ACTIVE_COMPLIANT&archiveTypeANC=ACTIVE_NON_COMPLIANT&vehicleCategoryGroup%5B%5D=Two%20Wheeler&vehicleFuels%5B%5D=ELECTRIC(BOV)&vehicleFuels%5B%5D=PURE%20EV",
+      "response": [
+        {
+          "year": 2025,
+          "yearAsString": null,
+          "registeredVehicleCount": 58936,
+          "monthlyCountList": null
+        },
+        {
+          "year": 2024,
+          "yearAsString": null,
+          "registeredVehicleCount": 64945,
+          "monthlyCountList": null
+        },
+        {
+          "year": 2023,
+          "yearAsString": null,
+          "registeredVehicleCount": 78324,
+          "monthlyCountList": null
+        }
+      ]
+    }
+  ]
+}
